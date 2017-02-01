@@ -1,1 +1,1 @@
-Use this Repo as a starter app lager project. Thanks. 
+You are welcome to use this Repo as a starter app larger NG2 projects. Thanks. 
